@@ -1,0 +1,1093 @@
+{
+  "audit_doc_audit": {
+    "arabic-r2000.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "arabic.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "big.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "curves.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "dims.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "layouts.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "mirrored-ocs.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "plan-mm.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "r12.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "three-d.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "xref-missing.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    }
+  },
+  "audit_malformed_readfile": {
+    "badgroup.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "empty.dxf": {
+      "message": "File 'C:\\Users\\pc\\AxialumeCAD\\app\\tests\\fixtures\\malformed\\empty.dxf' is not a DXF file.",
+      "readfile_error": "OSError"
+    },
+    "fake.dwg": {
+      "message": "File 'C:\\Users\\pc\\AxialumeCAD\\app\\tests\\fixtures\\malformed\\fake.dwg' is not a DXF file.",
+      "readfile_error": "OSError"
+    },
+    "garbage.dwg": {
+      "message": "File 'C:\\Users\\pc\\AxialumeCAD\\app\\tests\\fixtures\\malformed\\garbage.dwg' is not a DXF file.",
+      "readfile_error": "OSError"
+    },
+    "header-only.dwg": {
+      "message": "File 'C:\\Users\\pc\\AxialumeCAD\\app\\tests\\fixtures\\malformed\\header-only.dwg' is not a DXF file.",
+      "readfile_error": "OSError"
+    },
+    "nan-coords.dxf": {
+      "errors": 0,
+      "first_messages": [],
+      "fixes": 0
+    },
+    "trunc.dxf": {
+      "message": "Invalid group code \" \" at line 7467.",
+      "readfile_error": "DXFStructureError"
+    }
+  },
+  "build_notes": [],
+  "ezdxf_version": "1.4.5",
+  "file_sizes_and_sha256": {
+    "arabic-r2000.dxf": {
+      "bytes": 42320,
+      "sha256": "fe3750fc1fa5f5a564d641b18cc483eb6d2f74d89e8ee8f50b482d38c3202368"
+    },
+    "arabic.dxf": {
+      "bytes": 68386,
+      "sha256": "a3f4301582f308a21e5825b9dce9eefd64c1e690c7a008aae976990e386e61c0"
+    },
+    "big.dxf": {
+      "bytes": 11303346,
+      "sha256": "ffbe7d04e5fe7ec5486424352a25ea22ebf0a7ae3e2402dfd763d440077dc857"
+    },
+    "curves.dxf": {
+      "bytes": 69201,
+      "sha256": "8d2d1ef65621bd42a3d6b94141722480b5b258f004d3d311eb52dce05818cca7"
+    },
+    "dims.dxf": {
+      "bytes": 84257,
+      "sha256": "91d4ea6d63035abd326144bc33333657ad6e2296760b85f0475fda63485b60dc"
+    },
+    "layouts.dxf": {
+      "bytes": 71219,
+      "sha256": "1e840e51bce38dcf36ffc924deb060d9114a08019760d25d443ab5d85500df18"
+    },
+    "malformed/badgroup.dxf": {
+      "bytes": 75588,
+      "sha256": "682421e2c6150e2e86392d39d6d5a96c932ac5af3627ad77c71ab49ad487e1d4"
+    },
+    "malformed/empty.dxf": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "malformed/fake.dwg": {
+      "bytes": 48,
+      "sha256": "59335af364e1697430856c3b24819525b8bc64d59fbb494ad9e3b3fec2913d17"
+    },
+    "malformed/garbage.dwg": {
+      "bytes": 4096,
+      "sha256": "9582e77bd3d91583630e377e62e87bfd5776ee7b1575ef73ffbda9ca285ab636"
+    },
+    "malformed/header-only.dwg": {
+      "bytes": 128,
+      "sha256": "4cd80beed531be8c874b98c1c05c0db8eb55f304b4289c0dec1b3ec720dfcdda"
+    },
+    "malformed/nan-coords.dxf": {
+      "bytes": 126,
+      "sha256": "c414330c2375b0579fc65632117c7d4a7c153798989e9951a926e7825c7d5715"
+    },
+    "malformed/notes.txt": {
+      "bytes": 48,
+      "sha256": "59335af364e1697430856c3b24819525b8bc64d59fbb494ad9e3b3fec2913d17"
+    },
+    "malformed/trunc.dxf": {
+      "bytes": 45352,
+      "sha256": "b2f8a4ac0748a7e60e06e433b0865943f4603e20f302b9bf126f07571a204a10"
+    },
+    "mirrored-ocs.dxf": {
+      "bytes": 68361,
+      "sha256": "1272452704f31ecc1c3efb2d725bb61f4e127b6345407f1d05c848817ae752ab"
+    },
+    "plan-mm.dxf": {
+      "bytes": 75588,
+      "sha256": "682421e2c6150e2e86392d39d6d5a96c932ac5af3627ad77c71ab49ad487e1d4"
+    },
+    "r12.dxf": {
+      "bytes": 19544,
+      "sha256": "aab2bb98a8e88f2d37f4e27cb754780588c6684eac7690288af02fe30d82bf41"
+    },
+    "three-d.dxf": {
+      "bytes": 72150,
+      "sha256": "a6e28a8412876a2f336b8c791d16802f7499d11bea78c4cee46b49a35ab0c958"
+    },
+    "xref-missing.dxf": {
+      "bytes": 69360,
+      "sha256": "bac7285b0eedf0b3bd4ec358885c179aabc5dd6f46b6066de76d01b3bd69089b"
+    }
+  },
+  "files": {
+    "arabic-r2000.dxf": {
+      "dxfversion": "AC1015",
+      "encoding_note": "R2018 is UTF-8; R2000 is written with \\U+XXXX escapes by ezdxf",
+      "entity_counts_modelspace": {
+        "MTEXT": 2,
+        "TEXT": 2
+      },
+      "insunits": 4,
+      "layers": {
+        "جدران-الطابق": 1,
+        "دیوارەکان": 3
+      },
+      "strings": {
+        "mtext_arabic": "مخطط الطابق\\Pنموذج الغرفة",
+        "mtext_sorani": "نەخشەی نهۆم\\P{\\fArial|b1;ئەم دیوارە}",
+        "text_arabic": "مرحبا بالعالم",
+        "text_sorani": "سڵاو، بەخێربێن بۆ جیهان"
+      }
+    },
+    "arabic.dxf": {
+      "dxfversion": "AC1032",
+      "encoding_note": "UTF-8",
+      "entity_counts_modelspace": {
+        "MTEXT": 2,
+        "TEXT": 2
+      },
+      "insunits": 4,
+      "layers": {
+        "جدران-الطابق": 1,
+        "دیوارەکان": 3
+      },
+      "strings": {
+        "mtext_arabic": "مخطط الطابق\\Pنموذج الغرفة",
+        "mtext_sorani": "نەخشەی نهۆم\\P{\\fArial|b1;ئەم دیوارە}",
+        "text_arabic": "مرحبا بالعالم",
+        "text_sorani": "سڵاو، بەخێربێن بۆ جیهان"
+      }
+    },
+    "big.dxf": {
+      "bbox_xy": {
+        "max": [
+          450500.0,
+          3990500.0
+        ],
+        "min": [
+          450000.0,
+          3990000.0
+        ]
+      },
+      "block_inserts": {
+        "count": 200,
+        "name": "BLK_SITE"
+      },
+      "dxfversion": "AC1032",
+      "entity_counts_modelspace": {
+        "ARC": 5000,
+        "CIRCLE": 9800,
+        "INSERT": 200,
+        "LINE": 20000,
+        "LWPOLYLINE": 15000,
+        "TEXT": 10000
+      },
+      "entity_total": 60000,
+      "insunits": 6,
+      "seed": 20260101,
+      "site_m": {
+        "height": 500,
+        "offset": [
+          450000.0,
+          3990000.0
+        ],
+        "width": 500
+      },
+      "units": "m"
+    },
+    "curves.dxf": {
+      "arc_crossing_zero": {
+        "center": [
+          300,
+          0
+        ],
+        "end_deg": 30,
+        "length": 104.71975511965977,
+        "radius": 100,
+        "start_deg": -30
+      },
+      "bulged_stadium_lwpolyline": {
+        "area": 1785398.1633974481,
+        "perimeter": 5141.5926535897925,
+        "semicircle_radius": 500,
+        "vertices_xyb": [
+          [
+            500,
+            0,
+            0
+          ],
+          [
+            1500,
+            0,
+            1
+          ],
+          [
+            1500,
+            1000,
+            0
+          ],
+          [
+            500,
+            1000,
+            1
+          ]
+        ]
+      },
+      "circle": {
+        "area": 31415.926535897932,
+        "center": [
+          0,
+          0
+        ],
+        "circumference": 628.3185307179587,
+        "radius": 100.0
+      },
+      "dxfversion": "AC1032",
+      "ellipse": {
+        "area": 62831.853071795864,
+        "center": [
+          600,
+          0
+        ],
+        "major_axis_length": 200.0,
+        "minor_axis_length": 100.0,
+        "perimeter_numeric": 968.8448220547656,
+        "ratio": 0.5
+      },
+      "elliptical_arc": {
+        "center": [
+          1000,
+          0
+        ],
+        "end_param_rad": 3.141592653589793,
+        "length_numeric": 484.4224110273822,
+        "start_param": 0
+      },
+      "entity_counts_modelspace": {
+        "ARC": 1,
+        "CIRCLE": 1,
+        "ELLIPSE": 2,
+        "LWPOLYLINE": 1,
+        "POINT": 1,
+        "RAY": 1,
+        "SPLINE": 2,
+        "XLINE": 1
+      },
+      "fit_point_spline": {
+        "degree": 3,
+        "fit_point_count": 5
+      },
+      "insunits": 4,
+      "point": [
+        -500,
+        -500
+      ],
+      "rational_spline": {
+        "control_points": [
+          [
+            0,
+            2000
+          ],
+          [
+            300,
+            2400
+          ],
+          [
+            600,
+            2000
+          ],
+          [
+            900,
+            2400
+          ],
+          [
+            1200,
+            2000
+          ]
+        ],
+        "degree": 3,
+        "weights": [
+          1.0,
+          0.5,
+          1.0,
+          2.0,
+          1.0
+        ]
+      },
+      "ray": {
+        "direction": [
+          1,
+          0
+        ],
+        "start": [
+          -700,
+          700
+        ]
+      },
+      "units": "mm",
+      "xline": {
+        "direction": [
+          0,
+          1
+        ],
+        "start": [
+          -700,
+          -700
+        ]
+      }
+    },
+    "dims.dxf": {
+      "dimensions": [
+        {
+          "expected_measurement": 3000.0,
+          "type": "linear_rot0"
+        },
+        {
+          "expected_measurement": 2000.0,
+          "type": "linear_rot90"
+        },
+        {
+          "expected_measurement": 1562.049935181331,
+          "type": "aligned"
+        },
+        {
+          "expected_measurement_deg": 90.0,
+          "type": "angular_2line"
+        },
+        {
+          "expected_measurement_deg": 90.0,
+          "type": "angular_3point"
+        },
+        {
+          "radius": 800.0,
+          "type": "radius"
+        },
+        {
+          "diameter": 800.0,
+          "type": "diameter"
+        },
+        {
+          "feature_location": [
+            2000,
+            7000
+          ],
+          "type": "ordinate_y"
+        }
+      ],
+      "dxfversion": "AC1032",
+      "entity_counts_modelspace": {
+        "DIMENSION": 8,
+        "LEADER": 1,
+        "MULTILEADER": 1
+      },
+      "insunits": 4,
+      "leader": {
+        "vertices": [
+          [
+            0,
+            -2000
+          ],
+          [
+            500,
+            -2500
+          ],
+          [
+            1500,
+            -2500
+          ]
+        ]
+      },
+      "multileader": {
+        "content": "Wall type W1",
+        "insert": [
+          2500,
+          -2100
+        ]
+      },
+      "note": "DIMENSION count includes the 8 dims; each was .render()ed (anonymous block).",
+      "units": "mm"
+    },
+    "layouts.dxf": {
+      "dxfversion": "AC1032",
+      "insunits": 4,
+      "layers": {
+        "FROZEN_LAYER": 6,
+        "VISIBLE_LAYER": 3
+      },
+      "layouts": [
+        "Model",
+        "PLOT-1-50",
+        "PLOT-1-100"
+      ],
+      "modelspace_entities": {
+        "CIRCLE": 1,
+        "LINE": 2
+      },
+      "units": "mm",
+      "viewports": [
+        {
+          "frozen_layers": [],
+          "layout": "PLOT-1-50",
+          "paper_size_mm": [
+            400,
+            300
+          ],
+          "scale": "1:50",
+          "view_height_mm": 15000
+        },
+        {
+          "freeze_method": "Viewport.frozen_layers = [names]",
+          "frozen_layers": [
+            "FROZEN_LAYER"
+          ],
+          "layout": "PLOT-1-100",
+          "paper_size_mm": [
+            400,
+            300
+          ],
+          "scale": "1:100",
+          "view_height_mm": 30000
+        }
+      ]
+    },
+    "malformed": {
+      "badgroup.dxf": {
+        "bytes": 75588,
+        "expected": "group code line before LINE replaced by 'ZZ'"
+      },
+      "empty.dxf": {
+        "bytes": 0,
+        "expected": "zero bytes; readfile must fail"
+      },
+      "fake.dwg": {
+        "bytes": 48,
+        "expected": "copy of notes.txt named .dwg"
+      },
+      "garbage.dwg": {
+        "bytes": 4096,
+        "expected": "random bytes; not DXF or DWG"
+      },
+      "header-only.dwg": {
+        "bytes": 128,
+        "expected": "AC1032 magic plus zero bytes"
+      },
+      "nan-coords.dxf": {
+        "bytes": 126,
+        "expected": "LINE with nan start x and 1e400 end x"
+      },
+      "notes.txt": {
+        "bytes": 48,
+        "expected": "plain text note"
+      },
+      "trunc.dxf": {
+        "bytes": 45352,
+        "expected": "plan-mm.dxf cut at 60 percent; truncated ENTITIES"
+      }
+    },
+    "mirrored-ocs.dxf": {
+      "dxfversion": "AC1032",
+      "entity_counts_modelspace": {
+        "ARC": 2,
+        "CIRCLE": 2,
+        "LWPOLYLINE": 2
+      },
+      "hand_check_negz": {
+        "arc_center_local": [
+          100,
+          100,
+          0
+        ],
+        "expected_wcs_by_hand": [
+          -100,
+          100,
+          0
+        ]
+      },
+      "insunits": 4,
+      "note": "wcs_points computed with ezdxf Entity.ocs().to_wcs() as specified; the hand check is an independent cross-check.",
+      "units": "mm",
+      "wcs_samples_from_ezdxf_ocs": {
+        "arc_negz": {
+          "entity": "ARC extrusion (0,0,-1)",
+          "extrusion": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "ocs_x_axis_wcs": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "ocs_y_axis_wcs": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "wcs_points": {
+            "center": [
+              -100.0,
+              100.0,
+              0.0
+            ],
+            "end": [
+              -100.0,
+              150.0,
+              0.0
+            ],
+            "start": [
+              -150.0,
+              100.0,
+              0.0
+            ]
+          }
+        },
+        "arc_tilt": {
+          "entity": "ARC extrusion (1,2,3)",
+          "extrusion": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "ocs_x_axis_wcs": [
+            -0.894427191,
+            0.447213595,
+            0.0
+          ],
+          "ocs_y_axis_wcs": [
+            -0.358568583,
+            -0.717137166,
+            0.597614305
+          ],
+          "wcs_points": {
+            "center": [
+              -894.427191,
+              447.2135955,
+              0.0
+            ],
+            "end": [
+              -840.76155954,
+              420.38077977,
+              0.0
+            ],
+            "start": [
+              -948.09282246,
+              474.04641123,
+              0.0
+            ]
+          }
+        },
+        "circle_negz": {
+          "entity": "CIRCLE extrusion (0,0,-1)",
+          "extrusion": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "ocs_x_axis_wcs": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "ocs_y_axis_wcs": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "wcs_points": {
+            "center": [
+              -300.0,
+              100.0,
+              0.0
+            ]
+          }
+        },
+        "circle_tilt": {
+          "entity": "CIRCLE extrusion (1,2,3)",
+          "extrusion": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "ocs_x_axis_wcs": [
+            -0.894427191,
+            0.447213595,
+            0.0
+          ],
+          "ocs_y_axis_wcs": [
+            -0.358568583,
+            -0.717137166,
+            0.597614305
+          ],
+          "wcs_points": {
+            "center": [
+              -1341.6407865,
+              670.82039325,
+              0.0
+            ]
+          }
+        },
+        "lwpolyline_negz": {
+          "entity": "LWPOLYLINE extrusion (0,0,-1)",
+          "extrusion": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "ocs_x_axis_wcs": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "ocs_y_axis_wcs": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "wcs_points": {
+            "v0": [
+              -400.0,
+              100.0,
+              0.0
+            ],
+            "v1": [
+              -500.0,
+              100.0,
+              0.0
+            ]
+          }
+        },
+        "lwpolyline_tilt": {
+          "entity": "LWPOLYLINE extrusion (1,2,3)",
+          "extrusion": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "ocs_x_axis_wcs": [
+            -0.894427191,
+            0.447213595,
+            0.0
+          ],
+          "ocs_y_axis_wcs": [
+            -0.358568583,
+            -0.717137166,
+            0.597614305
+          ],
+          "wcs_points": {
+            "v0": [
+              -1073.3126292,
+              536.6563146,
+              0.0
+            ],
+            "v1": [
+              -1162.7553483,
+              581.37767415,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "plan-mm.dxf": {
+      "dashed_line": {
+        "layer": "CONSTR",
+        "linetype": "DASHED",
+        "ltscale": 2.0
+      },
+      "diagonal_line": {
+        "end": [
+          4000,
+          3000
+        ],
+        "length": 5000.0,
+        "start": [
+          0,
+          0
+        ]
+      },
+      "door_arc": {
+        "center": [
+          1000,
+          0
+        ],
+        "length": 1413.7166941154069,
+        "radius": 900,
+        "sweep_deg": 90
+      },
+      "door_block": {
+        "attdef_tag": "DOORNO",
+        "attrib_count": 6,
+        "insert_count": 6,
+        "inserts": [
+          {
+            "insert": [
+              1000,
+              0
+            ],
+            "tag": "D1"
+          },
+          {
+            "insert": [
+              2500,
+              3000
+            ],
+            "rotation": 180,
+            "tag": "D2"
+          },
+          {
+            "insert": [
+              0,
+              1500
+            ],
+            "rotation": 90,
+            "tag": "D3"
+          },
+          {
+            "insert": [
+              4000,
+              1500
+            ],
+            "tag": "D4",
+            "xscale": -1
+          },
+          {
+            "insert": [
+              6000,
+              0
+            ],
+            "tag": "D5",
+            "xscale": 1.5,
+            "yscale": 0.5
+          },
+          {
+            "insert": [
+              6000,
+              3000
+            ],
+            "rotation": 45,
+            "tag": "D6",
+            "xscale": -2,
+            "yscale": 2
+          }
+        ],
+        "name": "DOOR"
+      },
+      "dxfversion": "AC1032",
+      "entity_counts_modelspace": {
+        "ARC": 1,
+        "HATCH": 2,
+        "INSERT": 7,
+        "LINE": 6,
+        "LWPOLYLINE": 1,
+        "MTEXT": 1,
+        "TEXT": 1
+      },
+      "hatches": {
+        "ansi31_with_island": {
+          "island_area_mm2": 1000000.0,
+          "net_area_m2": 11.0,
+          "net_area_mm2": 11000000.0,
+          "outer_area_mm2": 12000000.0,
+          "pattern": "ANSI31"
+        },
+        "solid": {
+          "area_m2": 0.25,
+          "area_mm2": 250000.0
+        }
+      },
+      "insunits": 4,
+      "layer_linetype": {
+        "CONSTR": "CENTER"
+      },
+      "layers": {
+        "ANNOT": 7,
+        "CONSTR": 5,
+        "DIM": 2,
+        "DOORS": 3,
+        "FURN": 6,
+        "HATCH": 8,
+        "WALLS": 1,
+        "WINDOWS": 4
+      },
+      "linetypes_present": [
+        "CENTER",
+        "DASHED"
+      ],
+      "ltscale": 0.5,
+      "mtext": {
+        "note": "MTEXT does not decode %%c; it stays literal",
+        "plain": "Kitchen\nBold area %%c",
+        "raw": "Kitchen\\P{\\fArial|b1;Bold} area %%c"
+      },
+      "nested_block": {
+        "inner": "CHAIR",
+        "outer": "FURNITURE",
+        "outer_insert": [
+          2500,
+          500
+        ]
+      },
+      "room_area_m2_target": 12.0,
+      "room_closed_lwpolyline": {
+        "area_m2": 12.0,
+        "area_mm2": 12000000.0,
+        "vertices": [
+          [
+            0,
+            0
+          ],
+          [
+            4000,
+            0
+          ],
+          [
+            4000,
+            3000
+          ],
+          [
+            0,
+            3000
+          ]
+        ]
+      },
+      "text": {
+        "height": 200,
+        "raw": "Living room %%c50",
+        "rendered": "Living room Ø50"
+      },
+      "true_color_line": {
+        "layer": "ANNOT",
+        "true_color_hex": "#FF8000",
+        "true_color_int": 16744448
+      },
+      "units": "mm"
+    },
+    "r12.dxf": {
+      "block": {
+        "insert": [
+          2000,
+          0
+        ],
+        "name": "R12_BLOCK"
+      },
+      "dxfversion": "AC1009",
+      "entity_counts_modelspace": {
+        "INSERT": 1,
+        "LINE": 2,
+        "POLYLINE": 1,
+        "TEXT": 1
+      },
+      "insunits": null,
+      "insunits_note": "R12 has no $INSUNITS export; ezdxf drops it, so units are not stored",
+      "text": "R12 TEXT",
+      "units": "mm"
+    },
+    "three-d.dxf": {
+      "box_dimensions": [
+        100,
+        200,
+        300
+      ],
+      "box_volume_mm3": 6000000,
+      "dxfversion": "AC1032",
+      "entities": {
+        "3DFACE_box": {
+          "bbox": {
+            "max": [
+              100,
+              200,
+              300
+            ],
+            "min": [
+              0,
+              0,
+              0
+            ]
+          },
+          "faces": 6,
+          "offset_x": 0,
+          "volume_mm3": 6000000
+        },
+        "MESH_box": {
+          "bbox": {
+            "max": [
+              700,
+              200,
+              300
+            ],
+            "min": [
+              600,
+              0,
+              0
+            ]
+          },
+          "faces": 6,
+          "offset_x": 600,
+          "volume_mm3": 6000000
+        },
+        "polyface_box": {
+          "bbox": {
+            "max": [
+              400,
+              200,
+              300
+            ],
+            "min": [
+              300,
+              0,
+              0
+            ]
+          },
+          "faces": 6,
+          "offset_x": 300,
+          "volume_mm3": 6000000
+        },
+        "polyline3d": {
+          "bbox": {
+            "max": [
+              1000,
+              200,
+              300
+            ],
+            "min": [
+              900,
+              0,
+              0
+            ]
+          },
+          "offset_x": 900,
+          "points": [
+            [
+              900,
+              0,
+              0
+            ],
+            [
+              1000,
+              0,
+              0
+            ],
+            [
+              1000,
+              200,
+              0
+            ],
+            [
+              1000,
+              200,
+              300
+            ]
+          ]
+        }
+      },
+      "entity_counts_modelspace": {
+        "3DFACE": 6,
+        "MESH": 1,
+        "POLYLINE": 2
+      },
+      "file_bbox": {
+        "max": [
+          1000,
+          200,
+          300
+        ],
+        "min": [
+          0,
+          0,
+          0
+        ]
+      },
+      "insunits": 4,
+      "units": "mm"
+    },
+    "xref-missing.dxf": {
+      "deliberate_audit_errors": "none expected from these; missing external references are not audit errors",
+      "dxfversion": "AC1032",
+      "entity_counts_modelspace": {
+        "IMAGE": 1,
+        "INSERT": 1,
+        "TEXT": 1
+      },
+      "image": {
+        "file": "missing_photo.png",
+        "file_exists": false,
+        "insert": [
+          0,
+          1000
+        ],
+        "size_in_pixel": [
+          1000,
+          750
+        ],
+        "size_in_units": [
+          1000,
+          750
+        ]
+      },
+      "insunits": 4,
+      "text_style": {
+        "font": "romans.shx",
+        "font_exists": false,
+        "name": "ROMANS_MISSING"
+      },
+      "units": "mm",
+      "xref_block": {
+        "is_xref_flag_set": true,
+        "name": "SITE_XREF",
+        "target_path": "missing_site.dwg",
+        "xref_path_in_saved_file": true
+      }
+    }
+  },
+  "generator": "app/tests/make_fixtures.py"
+}

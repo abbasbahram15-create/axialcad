@@ -1,0 +1,10 @@
+; Splines through fit points: open, with end directions, closed, two points, many points
+(setvar "CMDECHO" 0) (setvar "OSMODE" 0) (setvar "INSUNITS" 4)
+(setq q "2000,5000" w "3000,6000" r "4500,5000" v "5000,6500")
+(command "_.SPLINE" q w r v "" "" "")
+(command "_.SPLINE" q w r v "" "2000,6000" "6000,6500")
+(command "_.SPLINE" q w r v "_C" "")
+(command "_.SPLINE" q w "" "2000,6000" "4000,6000")
+(command "_.SPLINE" q w "" "" "")
+(command "_.SPLINE" "0,0" "100,900" "150,950" "2000,100" "2100,-3000" "5000,40" "5000,60" "9000,0" "" "" "")
+(command "_.SPLINE" "0,0" "3000,0" "3000,3000" "_C" "")

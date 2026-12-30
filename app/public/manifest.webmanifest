@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "AxialCad",
+  "short_name": "AxialCad",
+  "description": "Offline CAD for DWG and DXF drawings and 3D models.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0d18",
+  "theme_color": "#121629",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "file_handlers": [
+    {
+      "action": "./",
+      "accept": {
+        "application/acad": [".dwg"],
+        "application/dxf": [".dxf"],
+        "model/step": [".step", ".stp"],
+        "model/iges": [".iges", ".igs"],
+        "model/stl": [".stl"],
+        "model/obj": [".obj"],
+        "model/gltf-binary": [".glb"],
+        "model/gltf+json": [".gltf"],
+        "application/vnd.axialume.backup": [".axbackup"]
+      }
+    }
+  ]
+}
